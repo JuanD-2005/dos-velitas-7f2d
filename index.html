@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101520">
+  <meta name="description" content="Una postal de Juan para Camila por el Día de las Velitas.">
+  <title>Dos velitas, tú y yo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="postal.js" defer></script>
+</head>
+<body>
+  <main class="postal">
+    <section class="cover" id="portada" aria-labelledby="saludo">
+      <div class="cover-inner">
+        <div class="cover-arch" aria-hidden="true"></div>
+        <svg class="seal" viewBox="0 0 80 92" aria-hidden="true">
+          <ellipse cx="40" cy="46" rx="35" ry="42"/>
+          <ellipse cx="40" cy="46" rx="39" ry="46"/>
+          <path d="M22 68h36M28 64h24M32 64V52h6v12m5 0V49h6v15"/>
+          <path class="seal-flame" d="M34.8 47c-3.4-2-.9-5.4.4-7.7 0 3.2 3.8 5.5-.4 7.7Z"/>
+          <path d="M46 48v-2M40 26v10m-5-5h10"/>
+          <circle cx="25" cy="39" r="1"/>
+          <circle cx="54" cy="34" r="1"/>
+        </svg>
+        <p class="cover-title">Dos velitas, tú y yo</p>
+        <h1 id="saludo">Camila, te guardé <em>una velita</em></h1>
+        <p class="invitation">La mía ya está prendida. ¿Prendes la tuya conmigo?</p>
+        <button class="primary" id="abrir" type="button">
+          Abrir la postal
+          <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+        </button>
+      </div>
+      <p class="occasion">Día de las Velitas <span aria-hidden="true">·</span> 7 de diciembre</p>
+    </section>
+
+    <section class="scene" id="escena" aria-labelledby="titulo-escena" hidden>
+      <h2 id="titulo-escena" tabindex="-1">Dos velitas, <em>tú y yo</em></h2>
+      <figure class="window">
+        <svg class="window-art" viewBox="0 0 480 360" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+              <stop class="sky-top"/><stop class="sky-horizon" offset="1"/>
+            </linearGradient>
+            <linearGradient id="frame" x2="1" y2="1" gradientUnits="objectBoundingBox">
+              <stop class="frame-light"/><stop class="frame-dark" offset="1"/>
+            </linearGradient>
+            <linearGradient id="sill" x2="0" y2="1" gradientUnits="objectBoundingBox">
+              <stop class="sill-back"/><stop class="sill-front" offset="1"/>
+            </linearGradient>
+            <linearGradient id="wax">
+              <stop class="wax-shadow"/><stop class="wax-light" offset=".34"/>
+              <stop class="wax-ivory" offset=".65"/><stop class="wax-shadow" offset="1"/>
+            </linearGradient>
+            <linearGradient id="flame" x2="0" y2="1" gradientUnits="objectBoundingBox">
+              <stop class="flame-outer"/><stop class="flame-mid" offset=".68"/><stop class="flame-base" offset="1"/>
+            </linearGradient>
+            <radialGradient id="amber">
+              <stop class="glow-core" stop-opacity=".52"/>
+              <stop class="glow-mid" offset=".36" stop-opacity=".23"/>
+              <stop class="glow-edge" offset="1" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="reflection">
+              <stop class="reflection-core" stop-opacity=".89"/>
+              <stop class="glow-mid" offset=".38" stop-opacity=".38"/>
+              <stop class="glow-edge" offset="1" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="town-blur"><feGaussianBlur stdDeviation="1.15"/></filter>
+            <filter id="shadow-blur"><feGaussianBlur stdDeviation="2.4"/></filter>
+            <path id="glass" d="M66 283V160a174 150 0 0 1 348 0v123Z"/>
+            <clipPath id="glass-clip"><use href="#glass"/></clipPath>
+            <g id="little-flame">
+              <path fill="url(#flame)" d="M0 0c-8.9 0-13.5-6.6-11.2-14.8C-9.3-22.5-.9-28.5 1-38c.8 9.3 9.5 15.8 10.1 24.7C11.7-5 7.3 0 0 0Z"/>
+              <path class="flame-heart" d="M.2-1c-4.9 0-6.6-3.9-5.1-8.3 1-3 4.5-6.4 5.3-11.7 1 5.5 4.9 9.5 5.1 13.9C5.7-3.5 3.7-1 .2-1Z"/>
+            </g>
+          </defs>
+
+          <path class="arch-shadow" d="M43 286V160C43 71 127 1 240 1s197 70 197 159v126Z"/>
+          <path fill="url(#frame)" d="M51 285V160C51 75 131 6 240 6s189 69 189 154v125Z"/>
+          <path class="frame-line" d="M58 281V160C58 79 137 13 240 13s182 66 182 147v121"/>
+          <use href="#glass" fill="url(#sky)"/>
+          <g clip-path="url(#glass-clip)">
+            <path class="hills" d="M45 246q48-24 96-14 40-37 107-26 43-40 102-16 44-15 87 4v100H45Z"/>
+            <path class="town" d="M55 254h27v-9h14l10-8 10 8h20v12h13v-24h18v-5l13 7v22h37v-13h29v8h30v-29h16v8h10v-18h22v30h23v-12h24v10h16v-31h13v-7h8v7h15v73H55Z"/>
+            <g class="distant-lights" filter="url(#town-blur)">
+              <circle cx="109" cy="250" r="2"/><circle cx="158" cy="241" r="1.7"/>
+              <circle cx="171" cy="250" r="1.8"/><circle cx="226" cy="251" r="1.8"/>
+              <circle cx="282" cy="233" r="1.8"/><circle cx="311" cy="224" r="2.3"/>
+              <circle cx="316" cy="235" r="1.7"/><circle cx="360" cy="241" r="2"/>
+              <circle cx="394" cy="223" r="2.3"/><circle cx="402" cy="236" r="1.8"/>
+            </g>
+            <path class="moon" d="M343 77a18 18 0 1 0 19 28 19 19 0 0 1-19-28Z"/>
+            <path class="starlight" d="M129 117h1m51-46h1m88 33h1m105 28h1M94 179h1m219-26h1m-95-56h1"/>
+            <path class="mullion" d="M240 14v272M64 174h352"/>
+            <path class="mullion-edge" d="M244 19v264M66 170h348"/>
+          </g>
+          <use href="#glass" class="glass-outline"/>
+
+          <path fill="url(#sill)" d="M55 280h370l34 46H21Z"/>
+          <path class="sill-grain" d="M46 296q129 5 244 0t145 2M32 313q124-5 211-1t204 0M124 320q97 3 186-1"/>
+          <path class="sill-lip" d="M21 326h438v9H21z"/>
+          <path class="sill-face" d="M28 335h424v17H28z"/>
+          <path class="sill-edge" d="M21 326h438M28 350h424"/>
+
+          <ellipse class="room-glow" cx="182" cy="172" rx="145" ry="141"/>
+          <ellipse class="room-glow cami-light" cx="296" cy="195" rx="158" ry="145"/>
+          <ellipse class="sill-reflection reflection-juan" cx="182" cy="306" rx="76" ry="17"/>
+          <ellipse class="sill-reflection reflection-cami" cx="296" cy="306" rx="73" ry="17"/>
+          <ellipse class="sill-reflection shared-reflection" cx="239" cy="319" rx="117" ry="9"/>
+          <ellipse class="candle-shadow" cx="184" cy="303" rx="29" ry="6" filter="url(#shadow-blur)"/>
+          <ellipse class="candle-shadow" cx="298" cy="303" rx="26" ry="6" filter="url(#shadow-blur)"/>
+
+          <g class="candle">
+            <path fill="url(#wax)" d="M158 212q22-8 45 0v85c0 12-45 12-45 0Z"/>
+            <ellipse class="wax-top" cx="180.5" cy="212" rx="22.5" ry="7.6"/>
+            <ellipse class="wax-pool" cx="180.5" cy="212" rx="13" ry="3.7"/>
+            <path class="wax-drip" d="M162 217c4 2 8 3 13 3-4 5-2 14-5 17-2 2-4 0-4-4s0-11-4-12Zm31 1 6-1c-3 4-1 12-4 12s-1-8-2-11Z"/>
+            <path class="wick" d="M180.5 212q-2-5 .5-10"/>
+          </g>
+          <g class="candle cami-candle">
+            <path fill="url(#wax)" d="M276 234q20-7 40 0v63c0 11-40 11-40 0Z"/>
+            <ellipse class="wax-top" cx="296" cy="234" rx="20" ry="6.8"/>
+            <ellipse class="wax-pool" cx="296" cy="234" rx="11.8" ry="3.4"/>
+            <path class="wax-drip" d="M280 238q6 3 12 3c-5 2-4 10-7 11-3 0-2-5-3-9Z"/>
+            <path class="wick" d="M296 234q-2-4 0-10"/>
+          </g>
+          <g transform="translate(181 203)">
+            <ellipse class="flame-aura" cy="-16" rx="39" ry="44"/>
+            <use href="#little-flame" class="flicker juan-flame"/>
+          </g>
+          <g class="cami-light" transform="translate(296 225)">
+            <ellipse class="flame-aura" cy="-17" rx="40" ry="44"/>
+            <use href="#little-flame" class="flicker cami-flame"/>
+          </g>
+        </svg>
+        <figcaption class="candle-names">
+          <span class="juan-name">Juan<span class="visually-hidden">, velita encendida</span></span>
+          <span class="cami-name">Cami<span class="visually-hidden" id="estado-cami">, velita apagada</span></span>
+        </figcaption>
+        <button class="candle-target" id="tocar-velita" type="button" aria-label="Prender la velita de Cami"></button>
+      </figure>
+
+      <button class="primary" id="prender" type="button">
+        <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a6 6 0 0 0 6-6c0-4-4-7-5-12-1 4-7 7-7 12a6 6 0 0 0 6 6Z"/><path d="M12 22c-2 0-3-2-2-4l2-3 2 3c1 2 0 4-2 4Z"/></svg>
+        Prender mi velita
+      </button>
+
+      <div class="revelation" id="revelacion" hidden>
+        <div class="divider" aria-hidden="true">
+          <svg viewBox="0 0 20 20"><path d="M10 1c0 5 4 9 9 9-5 0-9 4-9 9 0-5-4-9-9-9 5 0 9-4 9-9Z"/></svg>
+        </div>
+        <!-- Edita aquí el mensaje final y la firma. -->
+        <p class="message" id="mensaje" tabindex="-1">Mi monita</p>
+        <p class="signature">Juan</p>
+        <button class="restart" id="reiniciar" type="button">Volver a empezar</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
