@@ -324,12 +324,18 @@ h2 { font-size: clamp(1.9rem, 7vw, 3.2rem); line-height: 1.1; text-wrap: balance
 }
 .divider::before, .divider::after { content: ''; width: 2rem; height: 1px; background: var(--line); }
 .divider svg { width: .75rem; height: .75rem; fill: currentColor; }
+.dedication {
+  margin: 0 auto .32rem;
+  color: var(--honey-light);
+  font: italic 600 clamp(1.8rem, 7vw, 2.35rem)/1.1 var(--serif);
+}
 .message {
   margin: 0 auto;
   max-width: 28ch;
   font: 600 clamp(1.53rem, 5.5vw, 1.95rem)/1.29 var(--serif);
   text-wrap: pretty;
 }
+.message-close { display: block; margin-top: .2em; }
 .signature {
   margin: .55rem auto .25rem;
   color: var(--honey-light);

@@ -6,7 +6,7 @@ const candleButton = document.querySelector('#tocar-velita');
 const lightButton = document.querySelector('#prender');
 const candleStatus = document.querySelector('#estado-cami');
 const revelation = document.querySelector('#revelacion');
-const message = document.querySelector('#mensaje');
+const dedication = document.querySelector('#dedicatoria');
 const restartButton = document.querySelector('#reiniciar');
 
 openButton.addEventListener('click', () => {
@@ -22,11 +22,11 @@ function lightCandle() {
   candleButton.hidden = true;
   lightButton.hidden = true;
   revelation.hidden = false;
-  message.focus({ preventScroll: true });
+  dedication.focus({ preventScroll: true });
 
   // Si la pantalla es corta, enseña el comienzo del mensaje debajo de las llamas.
-  if (message.getBoundingClientRect().top + 64 > window.innerHeight) {
-    message.scrollIntoView({ block: 'nearest' });
+  if (dedication.getBoundingClientRect().top + 64 > window.innerHeight) {
+    dedication.scrollIntoView({ block: 'nearest' });
   }
 }
 

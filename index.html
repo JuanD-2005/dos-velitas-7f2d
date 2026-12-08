@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#101520">
   <meta name="description" content="Una postal de Juan para Camila por el Día de las Velitas.">
   <title>Dos velitas, tú y yo</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="postal.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="postal.js?v=2" defer></script>
 </head>
 <body>
   <main class="postal">
@@ -149,8 +149,9 @@
         <div class="divider" aria-hidden="true">
           <svg viewBox="0 0 20 20"><path d="M10 1c0 5 4 9 9 9-5 0-9 4-9 9 0-5-4-9-9-9 5 0 9-4 9-9Z"/></svg>
         </div>
-        <!-- Edita aquí el mensaje final y la firma. -->
-        <p class="message" id="mensaje" tabindex="-1">Mi monita</p>
+        <!-- Edita aquí la dedicatoria, el mensaje final y la firma. -->
+        <h3 class="dedication" id="dedicatoria" tabindex="-1">Mi monita</h3>
+        <p class="message" id="mensaje">Si pudiera pedir un deseo con estas dos velitas, pediría más noches contigo. <span class="message-close">Te quiero, Cami. ♡</span></p>
         <p class="signature">Juan</p>
         <button class="restart" id="reiniciar" type="button">Volver a empezar</button>
       </div>
